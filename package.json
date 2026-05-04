@@ -41,7 +41,7 @@
     "redux-mock-store": "^1.2.2",
     "redux-thunk": "^2.3.0",
     "sinon": "^6.1.4",
-    "uuid": "^3.0.1"
+    "uuid": "^14.0.0"
   },
   "scripts": {
     "start": "react-scripts start",
